@@ -1,1 +1,1 @@
-this is npthing it is just a emulator
+this is nothing it is just a emulator
